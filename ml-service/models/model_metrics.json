@@ -1,0 +1,44 @@
+{
+  "trainedAt": "2026-12-12T04:14:41.816038+00:00",
+  "dataset": {
+    "path": "C:\\Projects\\FULL STACK PROJECT\\ml-service\\data\\food_spoilage_dataset.csv",
+    "totalRows": 10000,
+    "trainRows": 8000,
+    "testRows": 2000,
+    "isSyntheticPrototype": true
+  },
+  "classification": {
+    "algorithm": "RandomForestClassifier",
+    "precisionWeighted": 0.8299,
+    "recallWeighted": 0.835,
+    "f1Weighted": 0.8298,
+    "rocAucWeightedOvr": 0.9673,
+    "classes": [
+      "Critical",
+      "High",
+      "Low",
+      "Medium"
+    ]
+  },
+  "shelfLifeRegression": {
+    "algorithm": "RandomForestRegressor",
+    "maeDays": 0.5042,
+    "rmseDays": 0.7812,
+    "r2Score": 0.964
+  },
+  "riskScoreRegression": {
+    "algorithm": "RandomForestRegressor",
+    "maePercent": 4.4563,
+    "rmsePercent": 6.5443,
+    "r2Score": 0.9504
+  },
+  "globalFeatureImportancesPct": {
+    "Food Category": 19.57,
+    "Storage Temperature": 43.91,
+    "Storage Humidity": 4.9,
+    "Transportation Duration": 11.48,
+    "Storage Duration": 12.94,
+    "Batch Quantity": 0.61,
+    "Initial Shelf Life": 6.58
+  }
+}

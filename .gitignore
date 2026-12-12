@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & Secrets
+.env
+backend/.env
+frontend/.env
+
+# Build Outputs
+frontend/dist/
+
+# Large generated ML model binaries (regenerate with: python generate_data.py && python train_model.py)
+ml-service/models/*.joblib
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
